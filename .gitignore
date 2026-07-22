@@ -1,0 +1,6 @@
+breez_config.json
+breez_token.json
+breez_token*.json
+*.expired.json
+__pycache__/
+*.pyc
